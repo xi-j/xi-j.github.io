@@ -6,11 +6,11 @@ lightbox: true
 
 profile:
   align: right
-  image: me.jpg
+  image: me-colosseum.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p style="font-size: 0.75em; color: #666;">
-      Monreale, Near Palermo Sicily
+      Me with Seagull in Colosseum
     </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
