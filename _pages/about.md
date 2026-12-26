@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p style="font-size: 0.75em; color: #666;">
-      Me with Seagull in Colosseum, Roma
+      Me with Roma Seagull in Colosseum
     </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
