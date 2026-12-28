@@ -23,10 +23,11 @@ announcements:
 ---
 
 
-I am a PhD candidate at [Columbia University](https://www.columbia.edu) in [Electrical Engineering](https://www.ee.columbia.edu) and [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu). Advised by Prof. [Nima Mesgarani](https://nima.ee.columbia.edu) in the [Neural Acoustic Processing Lab](https://naplab.ee.columbia.edu), I study Speech AI and Multimodal LLMs, aim to model and to assist human **Listening**, **Thinking**, and **Speaking**, spanning <strong>Speech-to-Text</strong> (*audio understanding*, *speech recognition*), <strong>Text-to-Speech</strong> (*speech synthesis*), and <strong>Speech-to-Speech</strong> (*spoken dialog system*, *speech enhancement*) applications.
+I am a PhD researcher working on **Voice AI** and **Multimodal LLMs**, with experience in **LLM post-training** and **evaluation** through internships at **Meta Superintelligence Labs** and **Microsoft Research**. I develop models for **Listening**, **Thinking**, and **Speaking**, spanning audio understanding, speech recognition and synthesis, and spoken dialog systems.
 
-I obtained my BS degree from [UIUC](https://illinois.edu) [ECE](https://ece.illinois.edu), where I worked with Dr. [Efthymios Tzinis](https://etzinis.github.io) and Prof. [Paris Smaragdis](https://www.mit.edu/~paris).
+At [Columbia University](https://www.columbia.edu/), I am advised by Prof. [Nima Mesgarani](https://nima.ee.columbia.edu/) in the [Neural Acoustic Processing Lab](https://naplab.ee.columbia.edu/), with affiliations in [Electrical Engineering](https://www.ee.columbia.edu/) and the [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu/). I earned my BS in Computer Engineering from [UIUC](https://illinois.edu/).
 
+***I am seeking full-time Research Scientist or Research Engineer opportunities starting in late 2027.***
 
 #### Education
 
