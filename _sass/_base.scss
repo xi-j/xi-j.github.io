@@ -296,6 +296,15 @@ ul.task-list input[type="checkbox"] {
     letter-spacing: -0.015em;
   }
 
+  .about-content .research-focus {
+    color: var(--global-theme-color);
+  }
+
+  .job-search em {
+    color: #b65c60;
+    font-weight: 400;
+  }
+
   .about-content {
     > p {
       margin-bottom: 1.25rem;
@@ -1673,4 +1682,8 @@ a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--global-theme-color);
   outline-offset: 4px;
+}
+
+html[data-theme="dark"] .about-page .job-search em {
+  color: #df9296;
 }
