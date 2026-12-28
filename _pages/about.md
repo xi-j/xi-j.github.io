@@ -54,7 +54,7 @@ I obtained my BS degree from [UIUC](https://illinois.edu) [ECE](https://ece.illi
 
   *Mentors:* Osama Hanna & Shun Zhang
 
-  *Project:* Conversational Voice Aesthetic Model with RL from Humans
+  *Project:* ([CVAM](https://arxiv.org/abs/2610.10868)) Conversational Voice Aesthetic Model with RL from Humans
   
   (paper coming soon)
 
