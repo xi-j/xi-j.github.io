@@ -57,7 +57,6 @@ At [Columbia University](https://www.columbia.edu/), I am advised by Prof. [Nima
 
   *Project:* ([CVAM](https://arxiv.org/abs/2610.10868)) Conversational Voice Aesthetic Model with RL from Humans
   
-  (paper coming soon)
 
 
 - **Microsoft Research** (MSR), Redmond, WA  
