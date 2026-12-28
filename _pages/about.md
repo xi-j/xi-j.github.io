@@ -23,11 +23,11 @@ announcements:
 ---
 
 
-I am a PhD researcher working on <strong class="research-focus">Voice AI</strong> and <strong class="research-focus">Multimodal LLMs</strong>, with experience in *LLM post-training* and *evaluation* through internships at Meta Superintelligence Labs and Microsoft Research. I develop models for *Listening*, *Thinking*, and *Speaking*, spanning audio understanding, speech recognition and synthesis, and spoken dialog systems.
+I am a PhD researcher working on <strong class="research-focus">Voice AI</strong> and <strong class="research-focus">Multimodal LLMs</strong>, with experience in *LLM post-training* and *evaluation* through internships at Meta Superintelligence Labs and Microsoft Research. I develop models for <em><u>Listening</u></em>, <em><u>Thinking</u></em>, and <em><u>Speaking</u></em>, spanning audio understanding, speech recognition and synthesis, and spoken dialog systems.
 
 At [Columbia University](https://www.columbia.edu/), I am advised by Prof. [Nima Mesgarani](https://nima.ee.columbia.edu/) in the [Neural Acoustic Processing Lab](https://naplab.ee.columbia.edu/), with affiliations in [Electrical Engineering](https://www.ee.columbia.edu/) and the [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu/). I earned my BS in Computer Engineering from [UIUC](https://illinois.edu/).
 
-<p class="job-search"><em>I am seeking full-time Research Scientist or Research Engineer opportunities starting in late 2027.</em></p>
+<p class="job-search"><em>I am seeking full-time Research Scientist / Engineer positions starting in late 2027.</em></p>
 
 #### Education
 
