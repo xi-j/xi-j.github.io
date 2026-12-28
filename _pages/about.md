@@ -9,7 +9,7 @@ profile:
   image: me-colosseum.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p style="font-size: 0.75em; color: #666;">
+    <p>
       Me with Roma Seagull in Colosseum
     </p>
 
@@ -23,7 +23,7 @@ announcements:
 ---
 
 
-I am a PhD candidate at [Columbia University](https://www.columbia.edu) in [Electrical Engineering](https://www.ee.columbia.edu) and [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu). Advised by Prof. [Nima Mesgarani](https://nima.ee.columbia.edu) in the [Neural Acoustic Processing Lab](https://naplab.ee.columbia.edu), I study Speech AI and Multimodal LLMs, aim to model and to assist human **Listening**, **Thinking**, and **Speaking**, spanning <span style="color: green;"><b>Speech-to-Text</b></span> (*audio understanding*, *speech recognition*), <span style="color: maroon;"><b>Text-to-Speech</b></span> (*speech synthesis*), and <span style="color: royalblue;"><b>Speech-to-Speech</b></span> (*spoken dialog system*, *speech enhancement*) applications.
+I am a PhD candidate at [Columbia University](https://www.columbia.edu) in [Electrical Engineering](https://www.ee.columbia.edu) and [Zuckerman Mind Brain Behavior Institute](https://zuckermaninstitute.columbia.edu). Advised by Prof. [Nima Mesgarani](https://nima.ee.columbia.edu) in the [Neural Acoustic Processing Lab](https://naplab.ee.columbia.edu), I study Speech AI and Multimodal LLMs, aim to model and to assist human **Listening**, **Thinking**, and **Speaking**, spanning <strong>Speech-to-Text</strong> (*audio understanding*, *speech recognition*), <strong>Text-to-Speech</strong> (*speech synthesis*), and <strong>Speech-to-Speech</strong> (*spoken dialog system*, *speech enhancement*) applications.
 
 I obtained my BS degree from [UIUC](https://illinois.edu) [ECE](https://ece.illinois.edu), where I worked with Dr. [Efthymios Tzinis](https://etzinis.github.io) and Prof. [Paris Smaragdis](https://www.mit.edu/~paris).
 

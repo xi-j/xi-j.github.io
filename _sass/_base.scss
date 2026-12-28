@@ -230,10 +230,30 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-// Small layout refinements scoped to the personal about page.
+// Restrained typography and spacing for the personal homepage.
 .about-page {
+  font-size: 1rem;
+  line-height: 1.75;
+
   .post-header {
-    margin-bottom: 1.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .post-title {
+    font-size: 2.6rem;
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.25;
+
+    .name-chinese {
+      display: inline-block;
+      margin-left: 0.5rem;
+      font-family: "STXingkai", "Xingkai SC", "华文行楷", "LXGW WenKai TC", serif;
+      font-size: 0.75em;
+      font-weight: 400;
+      letter-spacing: 0;
+      color: var(--global-text-color-light);
+    }
   }
 
   .profile {
@@ -241,53 +261,118 @@ ul.task-list input[type="checkbox"] {
     margin-bottom: 1.5rem;
 
     &.float-right {
-      margin-left: 2rem;
+      margin-left: 2.5rem;
     }
 
     &.float-left {
-      margin-right: 2rem;
+      margin-right: 2.5rem;
+    }
+
+    img {
+      border: 1px solid var(--global-divider-color);
     }
 
     .more-info {
+      font-family: inherit;
       text-align: center;
       line-height: 1.5;
+
+      p {
+        font-size: 0.75rem;
+        color: var(--global-text-color-light);
+      }
     }
+  }
+
+  h2,
+  .about-content h4 {
+    clear: both;
+    margin: 2.5rem 0 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--global-divider-color);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: -0.015em;
   }
 
   .about-content {
-    line-height: 1.7;
+    > p {
+      margin-bottom: 1.25rem;
+    }
 
-    h4 {
-      clear: both;
-      margin-top: 2rem;
-      margin-bottom: 1rem;
+    strong {
+      font-weight: 600;
     }
 
     ul {
-      padding-left: 1.25rem;
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
     }
 
     li {
-      padding-left: 0.25rem;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
 
       p {
-        margin-bottom: 0.35rem;
+        margin-bottom: 0.25rem;
       }
     }
 
+    // Section headings provide the separators without doubling the rules.
     hr {
-      margin: 1.75rem 0;
+      display: none;
     }
   }
 
-  .news th {
-    white-space: nowrap;
-    padding-right: 1rem;
+  .news {
+    .table-responsive {
+      scrollbar-width: thin;
+    }
+
+    th,
+    td {
+      padding-top: 0.55rem;
+      padding-bottom: 0.55rem;
+      line-height: 1.6;
+    }
+
+    th {
+      white-space: nowrap;
+      padding-right: 1.5rem;
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: var(--global-text-color-light);
+    }
   }
 
   .social {
-    margin-top: 2rem;
+    margin: 2.5rem 0 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--global-divider-color);
+    text-align: left;
+
+    .contact-icons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem;
+      font-size: 1.75rem;
+
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+      }
+    }
+
+    .contact-note {
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      line-height: 1.8;
+    }
   }
 
   @media (max-width: 575.98px) {
@@ -298,13 +383,18 @@ ul.task-list input[type="checkbox"] {
       &.float-right,
       &.float-left {
         float: none !important;
-        margin: 0 auto 1.5rem;
+        margin: 0 auto 1.75rem;
       }
     }
 
     .post-title {
       font-size: 2rem;
-      line-height: 1.3;
+    }
+
+    .news th {
+      white-space: normal;
+      min-width: 5.5rem;
+      padding-right: 0.75rem;
     }
   }
 }
@@ -566,6 +656,7 @@ ul.task-list input[type="checkbox"] {
 
 // Footer
 footer.fixed-bottom {
+  border-top: 1px solid var(--global-divider-color);
   background-color: var(--global-footer-bg-color);
   font-size: 0.75rem;
 
@@ -1575,4 +1666,11 @@ figure.cover {
 
 mjx-container[jax="CHTML"][display="true"] {
   overflow-x: auto;
+}
+
+// Keep keyboard navigation visible against both themes.
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 4px;
 }
